@@ -531,7 +531,7 @@ export default function TechWorldCaseStudy() {
               ))}
             </div>
             <div className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
-              <a href={profile.cv} target="_blank" rel="noreferrer" className="text-muted underline-offset-4 hover:text-neon hover:underline">
+              <a href={profile.cv} download="Pawig-CurriculumVitae.pdf" target="_blank" rel="noreferrer" className="text-muted underline-offset-4 hover:text-neon hover:underline">
                 Download CV
               </a>
             </div>

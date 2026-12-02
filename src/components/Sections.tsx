@@ -118,7 +118,7 @@ export function Footer() {
             </li>
             <li className="flex items-center gap-2.5">
               <i className="fi fi-rr-download flex text-neon" aria-hidden="true" />
-              <a href={profile.cv} download="Pawig-Curriculum-Vitae.pdf" className="transition hover:text-neon">
+              <a href={profile.cv} download="Pawig-CurriculumVitae.pdf" className="transition hover:text-neon">
                 Download CV (PDF)
               </a>
             </li>

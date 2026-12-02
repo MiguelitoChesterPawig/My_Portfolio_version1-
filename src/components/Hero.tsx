@@ -72,7 +72,7 @@ function Availability() {
         </span>
       </div>
 
-      {/* phones: one column; tablets: 2; desktop: 3 columns x 2 rows */}
+      {/* phones: one column; tablets: 2; desktop: 3 columns x 3 rows */}
       <dl className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
         {profile.availability.map((row, i) => (
           <motion.div
@@ -217,7 +217,7 @@ export function Hero() {
             </a>
             <a
               href={profile.cv}
-              download="Pawig-Curriculum-Vitae.pdf"
+              download="Pawig-CurriculumVitae.pdf"
               className="inline-flex items-center justify-center gap-2 rounded-lg border border-edge px-5 py-3 text-sm font-semibold text-fg transition hover:border-neon hover:text-neon"
             >
               <i className="fi fi-rr-download flex" aria-hidden="true" />

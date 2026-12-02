@@ -17,7 +17,7 @@ export const profile = {
   location: "South Caloocan City, Philippines",
   status: "Open to internships, OJT and junior roles",
   photo: "/images/profile.webp", // 46 KB (the original PNG was 1.6 MB)
-  cv: "/curriculum-vitae.pdf", // put your Curriculum Vitae in /public/curriculum-vitae.pdf
+  cv: "/Pawig-CurriculumVitae.pdf", // put your Curriculum Vitae in /public/Pawig-CurriculumVitae.pdf
 
   about: [
     "I'm an IT student at Global Reciprocal Colleges who enjoys the part of software most people never see: the back-end logic, the data, and how everything flows together.",
@@ -40,8 +40,12 @@ export const profile = {
     { icon: "fi-rr-briefcase", label: "Roles", value: ["Systems Analyst", "IT Support", "Junior Web Developer"] },
     { icon: "fi-rr-marker", label: "Location", value: "South Caloocan City · can report anywhere in Metro Manila (own motorcycle)" },
     { icon: "fi-rr-building", label: "Work setup", value: ["Onsite", "Hybrid"] },
-    { icon: "fi-rr-calendar", label: "Can start", value: "January 2027 · as soon as possible" },
+    { icon: "fi-rr-calendar", label: "Can start", value: "January 2027" },
     { icon: "fi-rr-hourglass-end", label: "OJT hours", value: "600 hours required" },
+    // school's preferred company qualifications
+    { icon: "fi-rr-time-past", label: "Company", value: "Established for at least 3 years" },
+    { icon: "fi-rr-document-signed", label: "MOA", value: "Willing to take OJT students and sign a Memorandum of Agreement (MOA) with my school" },
+    { icon: "fi-rr-wallet", label: "Allowance", value: "Internship allowance preferred · open to unpaid / voluntary OJT" },
   ] as { icon: string; label: string; value: string | string[] }[],
 
   links: {

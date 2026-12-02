@@ -3,7 +3,7 @@
    Projects and work text are written here in short, simple English so the CV fits on one page.
    1. Run:  node scripts/cv/build-cv.mjs
    2. Open scripts/cv/cv.html in Chrome, Ctrl+P, "Save as PDF", Paper A4, Margins "Default",
-      tick "Background graphics", save over public/curriculum-vitae.pdf */
+      tick "Background graphics", save over public/Pawig-CurriculumVitae.pdf */
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";

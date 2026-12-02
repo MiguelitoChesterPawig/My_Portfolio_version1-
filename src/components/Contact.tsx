@@ -202,7 +202,7 @@ export function Contact() {
           ))}
           <a
             href={profile.cv}
-            download="Pawig-Curriculum-Vitae.pdf"
+            download="Pawig-CurriculumVitae.pdf"
             className="block rounded-xl bg-neon px-5 py-4 text-center text-sm font-semibold text-bg transition hover:brightness-110 glow-neon"
           >
             Download my Curriculum Vitae (PDF)

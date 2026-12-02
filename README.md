@@ -48,7 +48,7 @@ Then open **http://localhost:3000** in your browser. Changes you save show up ri
 | Project screenshots | `public/images/projects/` | `images: [...]` |
 | TechWorld flowchart / ERD / DFD | `public/images/projects/` | `diagrams: [...]` |
 | Certificates | `public/images/certificates/` | `image: "..."` |
-| Curriculum Vitae | replace `public/curriculum-vitae.pdf` | `cv: "..."` |
+| Curriculum Vitae | replace `public/Pawig-CurriculumVitae.pdf` | `cv: "..."` |
 
 Tip: screenshots look best at **16:9** (e.g. 1280×720). Your photo looks best at **4:5**.
 
@@ -141,5 +141,5 @@ scripts/cv/               ← builds the PDF CV (uses scripts/cv/profile.png)
 .github/workflows/ci.yml  ← lint + type check + build on every push
 public/
   images/                 ← photos, screenshots, certificates
-  curriculum-vitae.pdf
+  Pawig-CurriculumVitae.pdf
 ```
